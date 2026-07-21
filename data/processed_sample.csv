@@ -1,0 +1,2 @@
+CO,NO,NO2,O3,SO2,PM2.5,PM10,NH3,timestamp,date,hour,day_of_week,AQI,PM25_PM10_ratio,is_rush_hour,is_night,is_weekend,month,season
+472.51,0.48,3.41,137.6,4.98,106.55,150.64,11.23,2026-02-09 12:34:24,2026-02-09,12,0,108.9635,0.707315454062666,0,0,0,2,Winter
